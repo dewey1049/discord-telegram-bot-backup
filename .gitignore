@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+*.log
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+*.json
+!.example.json
+.env
+.env.*
+.daily_positivity_env
+discord_memory.json
+discord_daily_posts.json
+telegram_bot_state.json
